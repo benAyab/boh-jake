@@ -1,0 +1,43 @@
+{
+  "name": "AlertThreshold",
+  "type": "object",
+  "properties": {
+    "zone": {
+      "type": "string",
+      "description": "Zone concern\u00e9e"
+    },
+    "metric_type": {
+      "type": "string",
+      "enum": [
+        "pm25",
+        "co2",
+        "cov"
+      ],
+      "description": "Type de m\u00e9trique"
+    },
+    "threshold_value": {
+      "type": "number",
+      "description": "Valeur seuil"
+    },
+    "alert_level": {
+      "type": "string",
+      "enum": [
+        "warning",
+        "danger",
+        "critical"
+      ],
+      "description": "Niveau d'alerte"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true,
+      "description": "Seuil activ\u00e9 ou non"
+    }
+  },
+  "required": [
+    "zone",
+    "metric_type",
+    "threshold_value",
+    "alert_level"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "AirQualityMeasurement",
+  "type": "object",
+  "properties": {
+    "zone": {
+      "type": "string",
+      "description": "Zone g\u00e9ographique de la mesure"
+    },
+    "pm25": {
+      "type": "number",
+      "description": "Particules fines PM2.5 en \u00b5g/m\u00b3"
+    },
+    "co2": {
+      "type": "number",
+      "description": "Dioxyde de carbone en ppm"
+    },
+    "cov": {
+      "type": "number",
+      "description": "Compos\u00e9s organiques volatils en ppb"
+    },
+    "temperature": {
+      "type": "number",
+      "description": "Temp\u00e9rature en \u00b0C"
+    },
+    "humidity": {
+      "type": "number",
+      "description": "Humidit\u00e9 relative en %"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Horodatage de la mesure"
+    },
+    "overall_quality": {
+      "type": "string",
+      "enum": [
+        "excellent",
+        "good",
+        "moderate",
+        "poor",
+        "very_poor",
+        "hazardous"
+      ],
+      "description": "Qualit\u00e9 globale de l'air"
+    }
+  },
+  "required": [
+    "zone",
+    "pm25",
+    "co2",
+    "cov",
+    "temperature",
+    "humidity",
+    "timestamp",
+    "overall_quality"
+  ]
+}
